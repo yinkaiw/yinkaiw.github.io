@@ -6,7 +6,7 @@ author_profile: true
 ---
 Papers
 ======
- * [SpecBridge: Bridging Mass Spectrometry and Molecular Representations via Cross-Modal Alignment](https://arxiv.org/abs/2601.17204) **Yinkai Wang**, Yan Zhou Chen, Xiaohui Chen, Li-Ping Liu, Soha Hassoun. Preprint on Arxiv
+ * [SpecBridge: Bridging Mass Spectrometry and Molecular Representations via Cross-Modal Alignment](https://arxiv.org/abs/2601.17204) **Yinkai Wang**, Yan Zhou Chen, Xiaohui Chen, Li-Ping Liu, Soha Hassoun. **Withdrawn.** The reported retrieval results should not be relied on.
  * [Evaluating Large Language Models in Scientific Discovery](https://arxiv.org/abs/2512.15567) Zhangde Song, Jieyu Lu, Yuanqi Du, Botao Yu, Thomas M. Pruyn, Yue Huang, Kehan Guo,  Xiuzhe Luo, Yuanhao Qu, Yi Qu, **Yinkai Wang**. (and 46 others). Preprint on Arxiv
  * [LabOS: The AI-XR Co-Scientist That Sees and Works With Humans](https://arxiv.org/pdf/2510.14861) Le Cong, Zaixi Zhang, Xiaotong Wang, Yin Di, Ruofan Jin, Michal Gerasimiuk, **Yinkai Wang**. (and 13 others). Preprint on Arxiv
  * [Large Language Model is Secretly a Protein Sequence Optimizer](https://arxiv.org/abs/2501.09274) **Yinkai Wang**, Jiaxing He, Yuanqi Du, Xiaohui Chen, Jianan Canal Li, Li-Ping Liu, Xiaolin Xu, Soha Hassoun. Research paper for ICLR LMRL workshop.
